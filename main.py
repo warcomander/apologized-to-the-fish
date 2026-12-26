@@ -5,6 +5,8 @@ stops asking politely and starts trading: a refill, or everyone
 learns whose microwaved fish the intern was blamed for — the intern
 who apologized for it. To the fish. Twice. The program writes that
 one text message to /output/entry.txt.
+
+The entry is exactly 124 characters, inside the 160 limit.
 """
 
 import os
